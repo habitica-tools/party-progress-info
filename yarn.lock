@@ -5436,7 +5436,7 @@ __metadata:
     html-webpack-plugin: "npm:^5.6.8"
     mobx: "npm:^7.1.7"
     mobx-react: "npm:^10.0.4"
-    preact: "npm:^11.0.0"
+    preact: "npm:^11.2.0"
     react: "npm:^19.3.0"
     typescript: "npm:^5.9"
     webpack: "npm:^5.113.0"
@@ -6925,15 +6925,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"preact@npm:^11.0.0":
-  version: 11.0.0
-  resolution: "preact@npm:11.0.0"
+"preact@npm:^11.2.0":
+  version: 11.2.0
+  resolution: "preact@npm:11.2.0"
   peerDependencies:
     preact-render-to-string: ">=6.7.0"
   peerDependenciesMeta:
     preact-render-to-string:
       optional: true
-  checksum: 10c0/3dfc797d46009e3ec8cf509662077a760301935cb9f5a4bdbdcb26fe69838cf621471742d87a125c6b1237ad78687d5d8fc0798a571038c35fe5e090c37ec502
+  checksum: 10c0/fe41726420bd65227eae2c8ca134d2933fe20a072a811fad36d49ccdff033dcbd76faa5f7215c2ca2d00d35cc0186231d2350e59309d1ccb7e1a56799f3e81e9
   languageName: node
   linkType: hard
 
