@@ -870,18 +870,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/plugin-syntax-decorators@npm:^8":
-  version: 8.0.1
-  resolution: "@babel/plugin-syntax-decorators@npm:8.0.1"
-  dependencies:
-    "@babel/helper-plugin-utils": "npm:^8.0.1"
-  peerDependencies:
-    "@babel/core": ^8.0.0
-  checksum: 10c0/e5db01d20743f6c76f3b3c4cc7bd9f9fedd16d6eeca70c0fafbf66258508346344c633f6e8e6deed73ec8a7be6cf4067ca746e374c37cc01ad77f6fa19ab020d
-  languageName: node
-  linkType: hard
-
-"@babel/plugin-syntax-decorators@npm:^8.1.5":
+"@babel/plugin-syntax-decorators@npm:^8, @babel/plugin-syntax-decorators@npm:^8.1.5":
   version: 8.1.5
   resolution: "@babel/plugin-syntax-decorators@npm:8.1.5"
   dependencies:
