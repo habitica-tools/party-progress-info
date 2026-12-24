@@ -37,7 +37,7 @@
     "webpack-dev-server": "^6.2.1"
   },
   "dependencies": {
-    "mobx": "^7.1.7",
+    "mobx": "^7.1.8",
     "mobx-react": "^10.0.4",
     "preact": "^11.3.0"
   },

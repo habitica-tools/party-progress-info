@@ -5742,7 +5742,7 @@ __metadata:
     eslint-plugin-n: "npm:^18.6.0"
     globals: "npm:^17.14.0"
     html-webpack-plugin: "npm:^5.6.8"
-    mobx: "npm:^7.1.7"
+    mobx: "npm:^7.1.8"
     mobx-react: "npm:^10.0.4"
     preact: "npm:^11.3.0"
     react: "npm:^19.3.0"
@@ -6821,10 +6821,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mobx@npm:^7.1.7":
-  version: 7.1.7
-  resolution: "mobx@npm:7.1.7"
-  checksum: 10c0/1f2fd16cd6c96aeacedcab517644c00eaec777b28f4c14da05b073003cf6157b0ba029e6af6f31f084c3d4e75ba9120d2681d4b9e873a95c0a6f4671998959e6
+"mobx@npm:^7.1.8":
+  version: 7.1.8
+  resolution: "mobx@npm:7.1.8"
+  checksum: 10c0/03688f3f9c07a96763a0f7af620042fb65a9f414d6bf37510818b4f371e9ac920bc20425d94d4ce9e97b332541910734a3d3908fcc5c068e8d1ccbaa27c1c16c
   languageName: node
   linkType: hard
 
